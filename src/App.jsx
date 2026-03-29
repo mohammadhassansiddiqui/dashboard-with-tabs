@@ -15,7 +15,7 @@ const ProfileView = () => (
     <div className="grid grid-cols-2 gap-4">
       <div className="p-4 bg-gray-50 rounded-lg">
         <p className="text-xs text-gray-400 uppercase font-bold">Email</p>
-        <p className="font-medium">hassan@example.com</p>
+        <p className="font-medium">siddiqui4630732@cloud.neduet.edu.pk</p>
       </div>
       <div className="p-4 bg-gray-50 rounded-lg">
         <p className="text-xs text-gray-400 uppercase font-bold">Member Since</p>
